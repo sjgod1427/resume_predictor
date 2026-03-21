@@ -1,4 +1,4 @@
-# 🚀 Resume Predictor App
+# 🚀 HIRESENSE
 
 An AI-powered Flutter application that analyzes resumes and predicts job roles, scores resumes, and provides actionable improvements.
 
